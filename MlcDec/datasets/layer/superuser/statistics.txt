@@ -1,0 +1,6 @@
+num_of_l0_edges:37305
+num_of_l1_edges:103149
+num_of_l2_edges:129152
+num_of_l3_edges:151801
+num_of_l4_edges:150819
+num_of_l5_edges:158762
