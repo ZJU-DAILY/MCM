@@ -1,3 +1,8 @@
+num_of_l0_nodes:159316
+num_of_l1_nodes:159316
+num_of_l2_nodes:159316
+num_of_l3_nodes:159316
+num_of_l4_nodes:159316
 num_of_l0_edges:13
 num_of_l1_edges:49498
 num_of_l2_edges:122943

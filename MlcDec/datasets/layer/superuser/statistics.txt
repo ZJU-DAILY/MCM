@@ -1,3 +1,9 @@
+num_of_l0_nodes:194085
+num_of_l1_nodes:194085
+num_of_l2_nodes:194085
+num_of_l3_nodes:194085
+num_of_l4_nodes:194085
+num_of_l5_nodes:194085
 num_of_l0_edges:37305
 num_of_l1_edges:103149
 num_of_l2_edges:129152
